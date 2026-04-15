@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Paragraph Example</title>
+</head>
+<body>
+    <p> i learn on open source technology the ifferent types of operating system sucha as windows such as linux , windows ,etc . and the operating system is a main part in computer or a backbone of a computer system </p>
+</body>
+</html>
